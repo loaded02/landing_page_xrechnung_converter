@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://smartbillparser.de/</loc>
-        <lastmod>2026-11-12</lastmod>
+        <lastmod>2026-12-23</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -14,7 +14,7 @@
     </url>
     <url>
         <loc>https://smartbillparser.de/termsOfUse</loc>
-        <lastmod>2026-10-30</lastmod>
+        <lastmod>2026-12-23</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.4</priority>
     </url>
@@ -26,7 +26,7 @@
     </url>
     <url>
         <loc>https://smartbillparser.de/imprint</loc>
-        <lastmod>2025-11-05</lastmod>
+        <lastmod>2025-12-23</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.4</priority>
     </url>
